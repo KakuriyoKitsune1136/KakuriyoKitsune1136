@@ -49,9 +49,9 @@ R.Widdleton:lilRonRon
 
 creds are valid: r.widdleton:lilronron
 
-everyother creds are not valid
+every other that we can see are not valid
 
-has smb shares but they are not important.
+it has smb shares but they are not important here.
 
 user nxc smb -u:'user' -p:'pass' and then options
 
@@ -77,11 +77,11 @@ if you can write to a file, it is always your next way forward.
 
 <figure><img src=".gitbook/assets/Slinky attack.png" alt=""><figcaption></figcaption></figure>
 
-netexc has a slinky module:
+netexc has a slinky module that can be utilized:
 
-Lets you create windows shortcuts with the icon attribute containing a URI to the specified server to the SMB shares.
+Slinky Lets you create windows shortcuts with the icon attribute containing a URI to the specified server to the SMB shares.
 
-grabbed H.Grangon's hash as a result.
+I grabbed H.Grangon's hash as a result.
 
 <figure><img src=".gitbook/assets/H.Grangon.png" alt=""><figcaption></figcaption></figure>
 
